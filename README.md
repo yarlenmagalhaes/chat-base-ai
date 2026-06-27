@@ -98,41 +98,6 @@ O workflow deve responder preferencialmente neste formato:
 
 O frontend também aceita respostas em `text`, `output`, `message` ou texto puro.
 
-## Publicar no GitHub
-
-Se ainda não criou o repositório no GitHub, crie um repositório vazio no site do GitHub. Depois, no terminal, dentro da pasta do projeto, rode:
-
-```bash
-git add .
-git commit -m "Primeira versao do BASE AI"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
-git push -u origin main
-```
-
-Troque `SEU-USUARIO` e `NOME-DO-REPOSITORIO` pelos dados do seu repositório.
-
-Se o remoto já existir e você só quiser atualizar o GitHub:
-
-```bash
-git add .
-git commit -m "Atualiza projeto"
-git push
-```
-
-## Publicar com GitHub Pages
-
-Depois de subir o projeto:
-
-1. Abra o repositório no GitHub.
-2. Vá em `Settings`.
-3. Entre em `Pages`.
-4. Em `Build and deployment`, selecione `Deploy from a branch`.
-5. Escolha a branch `main` e a pasta `/(root)`.
-6. Salve.
-
-O GitHub vai gerar uma URL pública para acessar o chatbot.
-
 ## Observação Sobre a URL do n8n
 
 Como este é um frontend estático, qualquer URL colocada em `config.js` fica visível para quem abrir o site. Isso é normal em projetos frontend, mas vale manter o workflow preparado para receber apenas o que você espera e configurar CORS no n8n quando publicar.
